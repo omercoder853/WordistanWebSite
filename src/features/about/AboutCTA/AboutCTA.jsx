@@ -19,7 +19,7 @@ export default function AboutCTA() {
           <p className="about-cta__desc">{t("about_cta_desc")}</p>
 
           <div className="about-cta__actions">
-            <Link to="#" className="about-cta__btn-primary">
+            <Link to="https://play.google.com/store/apps/details?id=tr.com.wordistan.app" rel="noopener noreferrer" target="_blank" className="about-cta__btn-primary">
               <svg
                 width="18"
                 height="18"

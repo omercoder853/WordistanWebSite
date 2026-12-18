@@ -83,7 +83,7 @@ function Hero() {
           <p className="hero__desc">{t("hero_description")}</p>
 
           <div className="hero__cta-row">
-            <a href="#" className="hero__btn hero__btn--primary" id="hero-cta-download">
+            <a href="https://play.google.com/store/apps/details?id=tr.com.wordistan.app" rel="noopener noreferrer" target="_blank" className="hero__btn hero__btn--primary" id="hero-cta-download">
               {/* Google Play icon */}
               <svg
                 className="hero__btn-icon"
@@ -94,7 +94,6 @@ function Hero() {
                 <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zM17.445 8.28l2.86 1.655a1 1 0 010 1.73l-2.86 1.656L14.91 12l2.536-3.72zM5.864 3.471l10.937 6.333-2.302 2.302-8.635-8.635z" />
               </svg>
               <div className="hero__btn-text">
-                <span className="hero__btn-sub">{t("hero_cta_primary_sub")}</span>
                 <span className="hero__btn-main">{t("hero_cta_primary")}</span>
               </div>
             </a>
